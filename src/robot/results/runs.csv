@@ -1,0 +1,7 @@
+time,command,commit,solution_sha,outcome
+2026-12-11T18:21:53+07:00,arm,01fc80d,d8be27a89c06,ok
+2026-12-11T18:22:02+07:00,predict A,01fc80d,d8be27a89c06,774 ký tự
+2026-12-11T18:22:26+07:00,matrix,01fc80d,d8be27a89c06,"lần 1, chọn astar_smooth ld 0.3, eval 5/5, 22 s"
+2026-12-11T18:22:35+07:00,predict B,01fc80d,d8be27a89c06,832 ký tự
+2026-12-11T18:24:03+07:00,phase --astar,01fc80d,d8be27a89c06,"lần 1, 30/30 eval tới đích, 88 s"
+2026-12-11T18:24:16+07:00,noise,01fc80d,d8be27a89c06,"18/20 tới đích, 9 s"
